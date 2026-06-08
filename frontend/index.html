@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG System - Retrieval Augmented Generation</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <h1>🤖 RAG System</h1>
+                <p>Retrieval Augmented Generation with Multiple Types & Domains</p>
+            </div>
+            <div class="health-indicator" id="healthIndicator">
+                <span class="status-dot"></span>
+                <span class="status-text">Connecting...</span>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Sidebar - Configuration -->
+            <aside class="sidebar">
+                <div class="config-panel">
+                    <h2>⚙️ Configuration</h2>
+                    
+                    <!-- RAG Type Selection -->
+                    <div class="config-section">
+                        <label for="ragType">RAG Type:</label>
+                        <select id="ragType">
+                            <option value="basic">Basic RAG</option>
+                            <option value="agentic">Agentic RAG</option>
+                            <option value="adaptive">Adaptive RAG</option>
+                            <option value="multiquery">Multi-Query RAG</option>
+                            <option value="hierarchical">Hierarchical RAG</option>
+                        </select>
+                    </div>
+
+                    <!-- Domain Selection -->
+                    <div class="config-section">
+                        <label for="domain">Domain:</label>
+                        <select id="domain">
+                            <option value="healthcare">Healthcare</option>
+                            <option value="finance">Finance</option>
+                            <option value="legal">Legal</option>
+                            <option value="ecommerce">E-commerce</option>
+                            <option value="customer_support">Customer Support</option>
+                        </select>
+                    </div>
+
+                    <!-- Top K Selection -->
+                    <div class="config-section">
+                        <label for="topK">Top K Results:</label>
+                        <input type="number" id="topK" min="1" max="20" value="5">
+                    </div>
+
+                    <!-- Vector DB Selection -->
+                    <div class="config-section">
+                        <label for="vectorDb">Vector Database:</label>
+                        <select id="vectorDb">
+                            <option value="chroma">Chroma (Local)</option>
+                            <option value="pinecone">Pinecone (Managed)</option>
+                            <option value="mock">Mock (Testing)</option>
+                        </select>
+                    </div>
+
+                    <button id="updateConfigBtn" class="btn btn-primary">Update Config</button>
+                </div>
+
+                <!-- RAG Info -->
+                <div class="rag-info-panel">
+                    <h3>ℹ️ About Current RAG</h3>
+                    <div id="ragInfoContent" class="info-content">
+                        <p>Select a RAG type to see details...</p>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Main Panel - Query & Results -->
+            <section class="main-panel">
+                <!-- Query Input -->
+                <div class="query-section">
+                    <h2>Query</h2>
+                    <div class="query-input-container">
+                        <textarea 
+                            id="queryInput" 
+                            placeholder="Enter your question here..."
+                            rows="4"
+                        ></textarea>
+                        <button id="submitBtn" class="btn btn-success">Submit Query</button>
+                    </div>
+                </div>
+
+                <!-- Results -->
+                <div class="results-section" id="resultsSection" style="display: none;">
+                    <h2>Answer</h2>
+                    <div id="answerContent" class="answer-box"></div>
+
+                    <!-- Sources -->
+                    <h3>📚 Sources</h3>
+                    <div id="sourcesContent" class="sources-box"></div>
+
+                    <!-- Metadata -->
+                    <h3>📊 Metadata</h3>
+                    <div id="metadataContent" class="metadata-box"></div>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+                    <div class="spinner"></div>
+                    <p>Processing query...</p>
+                </div>
+
+                <!-- Error Message -->
+                <div id="errorMessage" class="error-message" style="display: none;">
+                    <span class="error-text"></span>
+                    <button class="btn-close" onclick="this.parentElement.style.display='none'">×</button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>RAG System v1.0 | <a href="https://github.com/rag-system">GitHub</a> | <a href="https://docs.rag-system.com">Documentation</a></p>
+            <p>API Status: <span id="apiStatus">Checking...</span></p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="/js/app.js"></script>
+</body>
+</html>
