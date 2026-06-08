@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "id": "ecom_001",
+      "text": "Premium Wireless Headphones: Featuring active noise cancellation, 30-hour battery life, premium sound quality with deep bass, Bluetooth 5.0 connectivity, comfortable memory foam ear cups, IPX4 water resistance. Price: $299. Rating: 4.8/5 stars (2,500+ reviews). Ships free. 1-year warranty included.",
+      "metadata": {"category": "electronics", "price_range": "200-400", "rating": 4.8, "product_type": "audio"}
+    },
+    {
+      "id": "ecom_002",
+      "text": "Professional Running Shoes: Lightweight (8.2 oz), breathable mesh upper, responsive cushioning sole, suitable for road marathons, drop 10mm. Available sizes 5-15, multiple colors. Price: $120. Rating: 4.6/5 (1,800+ reviews). Free returns within 30 days. Recommended by professional athletes.",
+      "metadata": {"category": "footwear", "price_range": "100-150", "rating": 4.6, "product_type": "sports"}
+    },
+    {
+      "id": "ecom_003",
+      "text": "12-Cup Programmable Coffee Maker: Brew up to 12 cups, programmable timer, keeps coffee warm 2 hours, stainless steel exterior, glass carafe, easy-clean design. Price: $45. Rating: 4.5/5 (3,200+ reviews). 2-year warranty. Energy efficient design.",
+      "metadata": {"category": "kitchen", "price_range": "30-60", "rating": 4.5, "product_type": "appliances"}
+    },
+    {
+      "id": "ecom_004",
+      "text": "Ergonomic Laptop Stand: Adjustable height (8-13\"), aluminum construction, supports laptops up to 20kg, anti-slip rubber pads, foldable design for portability. Improves posture and reduces strain. Price: $35. Rating: 4.7/5 (900+ reviews). 3-year warranty.",
+      "metadata": {"category": "office", "price_range": "20-50", "rating": 4.7, "product_type": "accessories"}
+    },
+    {
+      "id": "ecom_005",
+      "text": "4K Webcam: 4K@30fps video, excellent low-light performance, wide 95° field of view, auto-focus, built-in microphone, USB plug-and-play. Price: $89. Rating: 4.4/5 (1,200+ reviews). Compatible with all major platforms.",
+      "metadata": {"category": "electronics", "price_range": "50-150", "rating": 4.4, "product_type": "tech"}
+    }
+  ]
+}

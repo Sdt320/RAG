@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "id": "healthcare_001",
+      "text": "Type 2 Diabetes: A chronic disease affecting how the body processes blood glucose. Symptoms include increased thirst, frequent urination, fatigue, and blurred vision. Risk factors include obesity, sedentary lifestyle, family history, and age (45+). Management involves lifestyle changes, medication, and regular monitoring.",
+      "metadata": {"type": "disease", "domain": "healthcare", "category": "endocrinology"}
+    },
+    {
+      "id": "healthcare_002",
+      "text": "Hypertension Management: High blood pressure affects 1 in 3 adults. Treatment includes lifestyle modifications (diet, exercise, stress reduction), medication (ACE inhibitors, beta-blockers, diuretics), and regular monitoring. Target is <130/80 mmHg.",
+      "metadata": {"type": "treatment", "domain": "healthcare", "category": "cardiology"}
+    },
+    {
+      "id": "healthcare_003",
+      "text": "COVID-19 Vaccination: Multiple FDA-approved vaccines available (Pfizer-BioNTech, Moderna, Johnson & Johnson). Highly effective at preventing severe disease and hospitalization. Common side effects: arm soreness, fatigue, mild fever. Serious side effects are rare.",
+      "metadata": {"type": "vaccination", "domain": "healthcare", "category": "infectious_disease"}
+    },
+    {
+      "id": "healthcare_004",
+      "text": "Anxiety Disorders: Include generalized anxiety disorder (GAD), panic disorder, social anxiety, and specific phobias. Symptoms: excessive worry, physical tension, sleep disturbance. Treatment: therapy (CBT), medication (SSRIs), lifestyle changes.",
+      "metadata": {"type": "mental_health", "domain": "healthcare", "category": "psychiatry"}
+    },
+    {
+      "id": "healthcare_005",
+      "text": "Healthy Diet Guidelines: WHO recommends limiting sugar <10% of daily calories, increasing fiber (25-30g/day), eating 5+ servings fruit/vegetables, limiting saturated fat <10%, and staying hydrated (2L water/day).",
+      "metadata": {"type": "prevention", "domain": "healthcare", "category": "nutrition"}
+    }
+  ]
+}

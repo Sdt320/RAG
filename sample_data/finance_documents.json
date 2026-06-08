@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "id": "finance_001",
+      "text": "Stock Market Fundamentals: The S&P 500 is a broad market index representing 500 large-cap US companies. Historical average annual return is approximately 10%. Price-to-Earnings (P/E) ratio measures company valuation. Market cap = share price × shares outstanding.",
+      "metadata": {"type": "equity", "domain": "finance", "category": "stocks"}
+    },
+    {
+      "id": "finance_002",
+      "text": "Bond Investment Guide: Government bonds are low-risk fixed income securities. Treasury bonds offer yields 2-5% depending on maturity. Corporate bonds have higher yields (5-8%) but higher risk. Duration measures interest rate sensitivity.",
+      "metadata": {"type": "fixed_income", "domain": "finance", "category": "bonds"}
+    },
+    {
+      "id": "finance_003",
+      "text": "Portfolio Diversification: Spreading investments across asset classes reduces risk. Common allocation: 60% stocks, 40% bonds (moderate risk). Rebalance annually. Diversification across sectors and geographies further reduces risk.",
+      "metadata": {"type": "strategy", "domain": "finance", "category": "allocation"}
+    },
+    {
+      "id": "finance_004",
+      "text": "Cryptocurrency Overview: Bitcoin and Ethereum are largest cryptocurrencies by market cap. High volatility (30-50% swings common). Use cases: store of value, transaction settlement, smart contracts. Regulatory landscape evolving.",
+      "metadata": {"type": "crypto", "domain": "finance", "category": "digital_assets"}
+    },
+    {
+      "id": "finance_005",
+      "text": "Retirement Planning: Start investing early for compound growth. Tax-advantaged accounts: 401(k), IRA, Roth IRA. General rule: retire with 25× annual expenses. Target allocation shifts to bonds as you age.",
+      "metadata": {"type": "planning", "domain": "finance", "category": "retirement"}
+    }
+  ]
+}

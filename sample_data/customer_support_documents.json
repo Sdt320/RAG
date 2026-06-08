@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "id": "support_001",
+      "text": "Password Reset Process: Click 'Forgot Password' on the login page. Enter your registered email address. Click the password reset link sent to your email (valid for 24 hours). Create a new password (minimum 8 characters, must include uppercase, lowercase, numbers, special characters). Confirm the new password. You're all set!",
+      "metadata": {"issue": "authentication", "difficulty": "easy", "category": "account"}
+    },
+    {
+      "id": "support_002",
+      "text": "Order Tracking Guide: Log in to your account. Navigate to 'My Orders' section. Click on the specific order you want to track. View tracking number and carrier information. Click carrier link to track shipment in real-time. Typical delivery: 3-5 business days (standard) or 1-2 business days (express).",
+      "metadata": {"issue": "order", "difficulty": "easy", "category": "shipping"}
+    },
+    {
+      "id": "support_003",
+      "text": "Return & Refund Policy: Returns accepted within 30 days of purchase. Items must be unused and in original packaging. Go to 'My Orders', select item, click 'Return'. Follow return shipping instructions. Refund processed within 5-7 business days after we receive the item. Shipping costs are non-refundable unless item is defective.",
+      "metadata": {"issue": "returns", "difficulty": "easy", "category": "refunds"}
+    },
+    {
+      "id": "support_004",
+      "text": "App Connection Issues: First, clear app cache in settings. Update to the latest version from your app store. Restart your device completely. If still not connecting, uninstall and reinstall the app. Check your internet connection (minimum 3G required). If problems persist, contact our technical support team at support@company.com.",
+      "metadata": {"issue": "technical", "difficulty": "medium", "category": "troubleshooting"}
+    },
+    {
+      "id": "support_005",
+      "text": "Billing & Charges Questions: View all charges in Account Settings > Billing section. Charges are itemized with dates and descriptions. If you see unauthorized charges, contact billing support within 60 days. We'll investigate and provide a refund if charges are erroneous. Auto-renewal charges are listed separately with cancellation options.",
+      "metadata": {"issue": "billing", "difficulty": "easy", "category": "billing"}
+    }
+  ]
+}

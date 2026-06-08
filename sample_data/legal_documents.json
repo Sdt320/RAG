@@ -1,0 +1,29 @@
+{
+  "documents": [
+    {
+      "id": "legal_001",
+      "text": "GDPR Compliance: General Data Protection Regulation (EU law) applies to any organization processing personal data of EU residents. Key requirements: obtain explicit consent, implement data protection measures, complete DPIA for risky processing, handle breaches within 72 hours, maintain records, appoint DPO for large organizations.",
+      "metadata": {"type": "regulation", "domain": "legal", "category": "data_privacy"}
+    },
+    {
+      "id": "legal_002",
+      "text": "Contract Key Clauses: Essential contract elements include: offer and acceptance, consideration, parties' intent, payment terms, delivery/completion, liability limitations, intellectual property rights, confidentiality provisions, dispute resolution mechanism, termination conditions.",
+      "metadata": {"type": "contract", "domain": "legal", "category": "commercial"}
+    },
+    {
+      "id": "legal_003",
+      "text": "Employment Law Essentials: Employers must comply with minimum wage laws, maximum working hours (typically 40/week), provide breaks, offer leave, implement non-discrimination policies, maintain safe workplace, handle grievances appropriately, maintain employment records.",
+      "metadata": {"type": "regulation", "domain": "legal", "category": "employment"}
+    },
+    {
+      "id": "legal_004",
+      "text": "Intellectual Property Protection: Patents protect inventions (20 years), trademarks protect brands (renewable indefinitely), copyrights protect creative works (life + 70 years), trade secrets protect confidential business information. Registration improves enforcement.",
+      "metadata": {"type": "ip_law", "domain": "legal", "category": "intellectual_property"}
+    },
+    {
+      "id": "legal_005",
+      "text": "Liability Clauses: Limit or exclude liability for specific damages types. Common provisions: cap liability at contract value, exclude consequential damages, exclude lost profits, require notice within timeframe. Courts may enforce or reject depending on fairness and jurisdiction.",
+      "metadata": {"type": "contract_clause", "domain": "legal", "category": "risk_management"}
+    }
+  ]
+}
